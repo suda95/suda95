@@ -63,19 +63,6 @@ A final-year Computer Science project designed to digitize savings, membership, 
   <img src="https://streak-stats.demolab.com?user=suda95&theme=tokyonight&hide_border=true" />
 </p>
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=suda95&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suda95&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=suda95&theme=tokyonight&hide_border=true" />
-</p>
-
 ## 🤝 Connect With Me
 
 <p align="left">
