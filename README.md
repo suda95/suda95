@@ -31,3 +31,23 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
+## 🚀 Featured Projects
+
+### 1. IMTS – Integrated Management Tracking & Service Management
+A web-based management system designed to streamline service requests, task tracking, and organizational workflows.
+
+**Technologies:** Next.js, React, Node.js, PostgreSQL, Docker
+
+🔗 [View Repository](https://github.com/suda95/imts)
+
+### 2. SMART Cars – BYD Dealership Website
+A modern dealership website focused on presenting BYD electric vehicles and providing customers with a professional browsing experience.
+
+**Focus:** Responsive Design, Frontend Development, User Experience
+
+### 3. Saving and Credit Management System
+A final-year Computer Science project designed to digitize savings, membership, and loan management processes.
+
+**Focus:** Requirements Analysis, System Design, Database Management, Full-Stack Development
+
+
